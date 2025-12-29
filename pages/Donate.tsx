@@ -1,6 +1,5 @@
-
 import React from 'react';
-import { Heart, CreditCard, Scroll, Building2, Gift, CheckCircle } from 'lucide-react';
+import { Heart, CreditCard, Scroll, Building2, Gift, CheckCircle, ArrowRight, Sparkles } from 'lucide-react';
 
 const Donate: React.FC = () => {
   return (
@@ -92,12 +91,13 @@ const Donate: React.FC = () => {
                 <input type="number" className="w-full pl-10 pr-4 py-4 bg-stone-50 border border-stone-200 rounded-xl focus:ring-2 focus:ring-emerald-500 outline-none" placeholder="Enter amount" />
               </div>
             </div>
-            <button className="w-full py-5 bg-emerald-700 text-white rounded-xl font-bold text-xl shadow-lg hover:bg-emerald-800 transition-all mb-6">
-              Continue to Payment
+            <button className="w-full py-5 bg-emerald-800 text-white rounded-xl font-bold shadow-lg hover:bg-emerald-900 transition-all flex items-center justify-center">
+              <Heart className="h-5 w-5 mr-2 fill-current" />
+              Proceed to Payment
             </button>
-            <div className="flex items-center justify-center space-x-2 text-stone-400 text-sm">
-              <CheckCircle className="h-4 w-4 text-emerald-500" />
-              <span>Secure Encrypted Transaction</span>
+            <div className="mt-6 flex items-center justify-center text-stone-400 text-xs">
+              <CheckCircle className="h-4 w-4 mr-2 text-emerald-500" />
+              Secure 256-bit SSL Encrypted Transaction
             </div>
           </div>
         </div>
@@ -106,5 +106,4 @@ const Donate: React.FC = () => {
   );
 };
 
-import { ArrowRight, Sparkles } from 'lucide-react';
 export default Donate;
